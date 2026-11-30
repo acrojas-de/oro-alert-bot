@@ -2,37 +2,9 @@
   "meta": {
     "timeframe": "60m",
     "period": "30d",
-    "updated_utc": "2026-11-30T02:40:30+00:00"
+    "updated_utc": "2026-11-30T12:17:42+00:00"
   },
   "series": [
-    {
-      "ts": "2026-08-28T16:51:18+00:00",
-      "candle_ts": "2026-08-28T11:00:00+00:00",
-      "score": 0,
-      "bias": "SHORT_CUIDADO",
-      "gold": 4575.7,
-      "gold_ema9": 4633.44,
-      "gold_ema21": 4643.14,
-      "gold_ema50": 4653.76,
-      "gold_rsi14": 30.13,
-      "gold_rsi14_prev": 41.86,
-      "dxy": 99.564,
-      "dxy_ema21": 99.2251,
-      "tnx": 4.72,
-      "tnx_ema21": 4.6777,
-      "nasdaq": 26425.08,
-      "nasdaq_ema21": 26353.69,
-      "ema_spread_pct": 0.002322,
-      "atr": 26.7946,
-      "atr_pct": 0.005856,
-      "ema21_slope_pct": -0.001474,
-      "tickers": {
-        "gold": "GC=F",
-        "dxy": "DX-Y.NYB",
-        "tnx": "^TNX",
-        "nasdaq": "^IXIC"
-      }
-    },
     {
       "ts": "2026-08-29T00:45:03+00:00",
       "candle_ts": "2026-08-28T15:00:00+00:00",
@@ -14004,6 +13976,34 @@
         "tnx": "^TNX",
         "nasdaq": "^IXIC"
       }
+    },
+    {
+      "ts": "2026-11-30T12:17:42+00:00",
+      "candle_ts": "2026-11-30T06:00:00+00:00",
+      "score": 25,
+      "bias": "SHORT_CUIDADO",
+      "gold": 3678.5,
+      "gold_ema9": 3682.76,
+      "gold_ema21": 3664.43,
+      "gold_ema50": 3631.73,
+      "gold_rsi14": 57.81,
+      "gold_rsi14_prev": 61.74,
+      "dxy": 104.286,
+      "dxy_ema21": 104.1156,
+      "tnx": 4.928,
+      "tnx_ema21": 4.8947,
+      "nasdaq": 23974.15,
+      "nasdaq_ema21": 23623.12,
+      "ema_spread_pct": 0.00889,
+      "atr": 23.0155,
+      "atr_pct": 0.006257,
+      "ema21_slope_pct": 0.000382,
+      "tickers": {
+        "gold": "GC=F",
+        "dxy": "DX-Y.NYB",
+        "tnx": "^TNX",
+        "nasdaq": "^IXIC"
+      }
     }
   ],
   "signals": [
@@ -19915,11 +19915,11 @@
   ],
   "state": {
     "metrics": {
-      "ema_spread": 26.0573,
-      "ema_spread_pct": 0.007044,
-      "atr": 31.2274,
-      "atr_pct": 0.008441,
-      "ema21_slope_pct": 0.001845,
+      "ema_spread": 32.7005,
+      "ema_spread_pct": 0.00889,
+      "atr": 23.0155,
+      "atr_pct": 0.006257,
+      "ema21_slope_pct": 0.000382,
       "thresholds": {
         "COMP_EMA_PCT": 0.0015,
         "COMP_ATR_PCT": 0.0018,
