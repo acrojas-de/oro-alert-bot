@@ -2,37 +2,9 @@
   "meta": {
     "timeframe": "60m",
     "period": "30d",
-    "updated_utc": "2026-12-17T00:59:29+00:00"
+    "updated_utc": "2026-12-17T06:56:03+00:00"
   },
   "series": [
-    {
-      "ts": "2026-09-03T05:26:44+00:00",
-      "candle_ts": "2026-09-03T00:00:00+00:00",
-      "score": 50,
-      "bias": "MIXTO_ESPERAR",
-      "gold": 4483.0,
-      "gold_ema9": 4453.63,
-      "gold_ema21": 4430.6,
-      "gold_ema50": 4432.71,
-      "gold_rsi14": 73.42,
-      "gold_rsi14_prev": 72.16,
-      "dxy": 99.412,
-      "dxy_ema21": 99.5662,
-      "tnx": 4.792,
-      "tnx_ema21": 4.7707,
-      "nasdaq": 26214.42,
-      "nasdaq_ema21": 26225.53,
-      "ema_spread_pct": 0.000471,
-      "atr": 16.7991,
-      "atr_pct": 0.003747,
-      "ema21_slope_pct": 0.001169,
-      "tickers": {
-        "gold": "GC=F",
-        "dxy": "DX-Y.NYB",
-        "tnx": "^TNX",
-        "nasdaq": "^IXIC"
-      }
-    },
     {
       "ts": "2026-09-03T09:59:35+00:00",
       "candle_ts": "2026-09-03T04:00:00+00:00",
@@ -14004,6 +13976,34 @@
         "tnx": "^TNX",
         "nasdaq": "^IXIC"
       }
+    },
+    {
+      "ts": "2026-12-17T06:56:03+00:00",
+      "candle_ts": "2026-12-17T00:00:00+00:00",
+      "score": 0,
+      "bias": "SHORT_CUIDADO",
+      "gold": 3695.8,
+      "gold_ema9": 3684.51,
+      "gold_ema21": 3682.5,
+      "gold_ema50": 3693.83,
+      "gold_rsi14": 56.2,
+      "gold_rsi14_prev": 55.7,
+      "dxy": 106.498,
+      "dxy_ema21": 106.4266,
+      "tnx": 4.893,
+      "tnx_ema21": 4.8749,
+      "nasdaq": 23531.96,
+      "nasdaq_ema21": 23390.01,
+      "ema_spread_pct": 0.003066,
+      "atr": 15.7889,
+      "atr_pct": 0.004272,
+      "ema21_slope_pct": 0.00036,
+      "tickers": {
+        "gold": "GC=F",
+        "dxy": "DX-Y.NYB",
+        "tnx": "^TNX",
+        "nasdaq": "^IXIC"
+      }
     }
   ],
   "signals": [
@@ -19944,15 +19944,33 @@
       "ema21": 3677.3,
       "stop_price": 3673.58,
       "confirm_pct": 0.003
+    },
+    {
+      "ts": "2026-12-17T06:56:03+00:00",
+      "asset": "GOLD",
+      "type": "CONFIRM_UP",
+      "reason": "Confirmación alcista: 0.58% (+21.50$) desde cruce 3679.10",
+      "strength": 3,
+      "price": 3700.6,
+      "from_price": 3679.1,
+      "move": 21.5,
+      "move_pct": 0.005844,
+      "threshold_pct": 0.003,
+      "stop_price": 3673.58,
+      "source_ts": "2026-12-16T18:00:00+00:00",
+      "source_type": "BUY",
+      "exec_timeframe": "5m",
+      "warmup_bars": 1,
+      "p_base": 3702.4
     }
   ],
   "state": {
     "metrics": {
-      "ema_spread": 17.256,
-      "ema_spread_pct": 0.00469,
-      "atr": 17.1011,
-      "atr_pct": 0.004648,
-      "ema21_slope_pct": 4.9e-05,
+      "ema_spread": 11.3304,
+      "ema_spread_pct": 0.003066,
+      "atr": 15.7889,
+      "atr_pct": 0.004272,
+      "ema21_slope_pct": 0.00036,
       "thresholds": {
         "COMP_EMA_PCT": 0.0015,
         "COMP_ATR_PCT": 0.0018,
@@ -19960,16 +19978,6 @@
         "ATR_LEN": 14
       }
     },
-    "market_state": "NORMAL",
-    "pending_confirm": {
-      "direction": "UP",
-      "from_ts": "2026-12-16T18:00:00+00:00",
-      "from_price": 3679.10009765625,
-      "threshold_pct": 0.003,
-      "stop_price": 3673.581447509766,
-      "warmup_bars": 1,
-      "source_type": "BUY",
-      "created_at": "2026-12-17T00:59:29+00:00"
-    }
+    "market_state": "NORMAL"
   }
 }
