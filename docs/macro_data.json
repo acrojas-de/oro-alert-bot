@@ -2,37 +2,9 @@
   "meta": {
     "timeframe": "60m",
     "period": "30d",
-    "updated_utc": "2026-12-20T20:46:53+00:00"
+    "updated_utc": "2026-12-20T23:56:01+00:00"
   },
   "series": [
-    {
-      "ts": "2026-09-05T19:04:33+00:00",
-      "candle_ts": "2026-09-04T15:00:00+00:00",
-      "score": 0,
-      "bias": "SHORT_CUIDADO",
-      "gold": 4482.0,
-      "gold_ema9": 4480.94,
-      "gold_ema21": 4491.42,
-      "gold_ema50": 4486.4,
-      "gold_rsi14": 46.83,
-      "gold_rsi14_prev": 43.29,
-      "dxy": 99.145,
-      "dxy_ema21": 99.111,
-      "tnx": 4.778,
-      "tnx_ema21": 4.7665,
-      "nasdaq": 26498.4,
-      "nasdaq_ema21": 26437.79,
-      "ema_spread_pct": 0.00112,
-      "atr": 23.2015,
-      "atr_pct": 0.005177,
-      "ema21_slope_pct": -0.00021,
-      "tickers": {
-        "gold": "GC=F",
-        "dxy": "DX-Y.NYB",
-        "tnx": "^TNX",
-        "nasdaq": "^IXIC"
-      }
-    },
     {
       "ts": "2026-09-05T21:07:27+00:00",
       "candle_ts": "2026-09-04T15:00:00+00:00",
@@ -14004,6 +13976,34 @@
         "tnx": "^TNX",
         "nasdaq": "^IXIC"
       }
+    },
+    {
+      "ts": "2026-12-20T23:56:01+00:00",
+      "candle_ts": "2026-12-18T16:00:00+00:00",
+      "score": 0,
+      "bias": "SHORT_CUIDADO",
+      "gold": 3677.9,
+      "gold_ema9": 3670.6,
+      "gold_ema21": 3676.81,
+      "gold_ema50": 3686.4,
+      "gold_rsi14": 49.05,
+      "gold_rsi14_prev": 40.98,
+      "dxy": 106.441,
+      "dxy_ema21": 106.2564,
+      "tnx": 4.983,
+      "tnx_ema21": 4.9486,
+      "nasdaq": 24819.61,
+      "nasdaq_ema21": 24249.34,
+      "ema_spread_pct": 0.002607,
+      "atr": 13.4678,
+      "atr_pct": 0.003662,
+      "ema21_slope_pct": 3e-05,
+      "tickers": {
+        "gold": "GC=F",
+        "dxy": "DX-Y.NYB",
+        "tnx": "^TNX",
+        "nasdaq": "^IXIC"
+      }
     }
   ],
   "signals": [
@@ -19962,15 +19962,26 @@
       "exec_timeframe": "5m",
       "warmup_bars": 1,
       "p_base": 3702.4
+    },
+    {
+      "ts": "2026-12-18T16:00:00+00:00",
+      "asset": "GOLD",
+      "type": "BUY",
+      "reason": "Cruce alcista: precio pasa por encima de EMA21",
+      "strength": 2,
+      "price": 3677.9,
+      "ema21": 3676.81,
+      "stop_price": 3672.38,
+      "confirm_pct": 0.003
     }
   ],
   "state": {
     "metrics": {
-      "ema_spread": 10.0386,
-      "ema_spread_pct": 0.002739,
-      "atr": 13.4951,
-      "atr_pct": 0.003682,
-      "ema21_slope_pct": -0.000322,
+      "ema_spread": 9.5869,
+      "ema_spread_pct": 0.002607,
+      "atr": 13.4678,
+      "atr_pct": 0.003662,
+      "ema21_slope_pct": 3e-05,
       "thresholds": {
         "COMP_EMA_PCT": 0.0015,
         "COMP_ATR_PCT": 0.0018,
@@ -19978,6 +19989,16 @@
         "ATR_LEN": 14
       }
     },
-    "market_state": "NORMAL"
+    "market_state": "NORMAL",
+    "pending_confirm": {
+      "direction": "UP",
+      "from_ts": "2026-12-18T16:00:00+00:00",
+      "from_price": 3677.89990234375,
+      "threshold_pct": 0.003,
+      "stop_price": 3672.3830524902346,
+      "warmup_bars": 1,
+      "source_type": "BUY",
+      "created_at": "2026-12-20T23:56:01+00:00"
+    }
   }
 }
