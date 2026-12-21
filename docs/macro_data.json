@@ -2,37 +2,9 @@
   "meta": {
     "timeframe": "60m",
     "period": "30d",
-    "updated_utc": "2026-12-21T10:53:22+00:00"
+    "updated_utc": "2026-12-21T19:58:50+00:00"
   },
   "series": [
-    {
-      "ts": "2026-09-06T00:15:34+00:00",
-      "candle_ts": "2026-09-04T15:00:00+00:00",
-      "score": 0,
-      "bias": "SHORT_CUIDADO",
-      "gold": 4482.0,
-      "gold_ema9": 4480.94,
-      "gold_ema21": 4491.42,
-      "gold_ema50": 4486.4,
-      "gold_rsi14": 46.83,
-      "gold_rsi14_prev": 43.29,
-      "dxy": 99.145,
-      "dxy_ema21": 99.111,
-      "tnx": 4.778,
-      "tnx_ema21": 4.7665,
-      "nasdaq": 26498.4,
-      "nasdaq_ema21": 26437.79,
-      "ema_spread_pct": 0.00112,
-      "atr": 23.2015,
-      "atr_pct": 0.005177,
-      "ema21_slope_pct": -0.00021,
-      "tickers": {
-        "gold": "GC=F",
-        "dxy": "DX-Y.NYB",
-        "tnx": "^TNX",
-        "nasdaq": "^IXIC"
-      }
-    },
     {
       "ts": "2026-09-06T04:42:32+00:00",
       "candle_ts": "2026-09-04T15:00:00+00:00",
@@ -14004,6 +13976,34 @@
         "tnx": "^TNX",
         "nasdaq": "^IXIC"
       }
+    },
+    {
+      "ts": "2026-12-21T19:58:50+00:00",
+      "candle_ts": "2026-12-21T13:00:00+00:00",
+      "score": 25,
+      "bias": "SHORT_CUIDADO",
+      "gold": 3635.5,
+      "gold_ema9": 3647.33,
+      "gold_ema21": 3658.47,
+      "gold_ema50": 3672.04,
+      "gold_rsi14": 33.13,
+      "gold_rsi14_prev": 34.55,
+      "dxy": 106.179,
+      "dxy_ema21": 106.2047,
+      "tnx": 5.011,
+      "tnx_ema21": 4.9797,
+      "nasdaq": 24949.65,
+      "nasdaq_ema21": 24549.71,
+      "ema_spread_pct": 0.003733,
+      "atr": 13.597,
+      "atr_pct": 0.00374,
+      "ema21_slope_pct": -0.000632,
+      "tickers": {
+        "gold": "GC=F",
+        "dxy": "DX-Y.NYB",
+        "tnx": "^TNX",
+        "nasdaq": "^IXIC"
+      }
     }
   ],
   "signals": [
@@ -19984,15 +19984,33 @@
       "ema21": 3680.03,
       "stop_price": 3674.0,
       "confirm_pct": 0.003
+    },
+    {
+      "ts": "2026-12-21T19:58:50+00:00",
+      "asset": "GOLD",
+      "type": "CONFIRM_DOWN",
+      "reason": "Confirmación bajista: -0.94% (-34.60$) desde cruce 3668.50",
+      "strength": 3,
+      "price": 3633.9,
+      "from_price": 3668.5,
+      "move": -34.6,
+      "move_pct": -0.009432,
+      "threshold_pct": 0.003,
+      "stop_price": 3674.0,
+      "source_ts": "2026-12-20T21:00:00+00:00",
+      "source_type": "SELL",
+      "exec_timeframe": "5m",
+      "warmup_bars": 1,
+      "p_base": 3637.1
     }
   ],
   "state": {
     "metrics": {
-      "ema_spread": 7.2611,
-      "ema_spread_pct": 0.00198,
-      "atr": 14.2176,
-      "atr_pct": 0.003878,
-      "ema21_slope_pct": -0.000248,
+      "ema_spread": 13.5718,
+      "ema_spread_pct": 0.003733,
+      "atr": 13.597,
+      "atr_pct": 0.00374,
+      "ema21_slope_pct": -0.000632,
       "thresholds": {
         "COMP_EMA_PCT": 0.0015,
         "COMP_ATR_PCT": 0.0018,
@@ -20000,16 +20018,6 @@
         "ATR_LEN": 14
       }
     },
-    "market_state": "NORMAL",
-    "pending_confirm": {
-      "direction": "DOWN",
-      "from_ts": "2026-12-20T21:00:00+00:00",
-      "from_price": 3668.5,
-      "threshold_pct": 0.003,
-      "stop_price": 3674.00275,
-      "warmup_bars": 1,
-      "source_type": "SELL",
-      "created_at": "2026-12-21T03:20:08+00:00"
-    }
+    "market_state": "NORMAL"
   }
 }
