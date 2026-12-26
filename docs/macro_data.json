@@ -2,37 +2,9 @@
   "meta": {
     "timeframe": "60m",
     "period": "30d",
-    "updated_utc": "2026-12-26T03:07:39+00:00"
+    "updated_utc": "2026-12-26T09:46:09+00:00"
   },
   "series": [
-    {
-      "ts": "2026-09-08T17:30:55+00:00",
-      "candle_ts": "2026-09-08T12:00:00+00:00",
-      "score": 25,
-      "bias": "SHORT_CUIDADO",
-      "gold": 4438.3,
-      "gold_ema9": 4445.66,
-      "gold_ema21": 4458.64,
-      "gold_ema50": 4470.22,
-      "gold_rsi14": 39.52,
-      "gold_rsi14_prev": 39.98,
-      "dxy": 98.892,
-      "dxy_ema21": 98.9576,
-      "tnx": 4.798,
-      "tnx_ema21": 4.7747,
-      "nasdaq": 26474.82,
-      "nasdaq_ema21": 26446.37,
-      "ema_spread_pct": 0.00261,
-      "atr": 19.4302,
-      "atr_pct": 0.004378,
-      "ema21_slope_pct": -0.000458,
-      "tickers": {
-        "gold": "GC=F",
-        "dxy": "DX-Y.NYB",
-        "tnx": "^TNX",
-        "nasdaq": "^IXIC"
-      }
-    },
     {
       "ts": "2026-09-08T20:08:57+00:00",
       "candle_ts": "2026-09-08T14:00:00+00:00",
@@ -13992,6 +13964,34 @@
       "dxy_ema21": 106.2366,
       "tnx": 5.032,
       "tnx_ema21": 5.0153,
+      "nasdaq": 25247.95,
+      "nasdaq_ema21": 24863.55,
+      "ema_spread_pct": 0.001119,
+      "atr": 13.4604,
+      "atr_pct": 0.00369,
+      "ema21_slope_pct": 0.000366,
+      "tickers": {
+        "gold": "GC=F",
+        "dxy": "DX-Y.NYB",
+        "tnx": "^TNX",
+        "nasdaq": "^IXIC"
+      }
+    },
+    {
+      "ts": "2026-12-26T09:46:09+00:00",
+      "candle_ts": "2026-12-24T11:30:00+00:00",
+      "score": 50,
+      "bias": "MIXTO_ESPERAR",
+      "gold": 3648.0,
+      "gold_ema9": 3645.14,
+      "gold_ema21": 3634.64,
+      "gold_ema50": 3630.56,
+      "gold_rsi14": 59.19,
+      "gold_rsi14_prev": 60.14,
+      "dxy": 106.057,
+      "dxy_ema21": 106.2366,
+      "tnx": 5.028,
+      "tnx_ema21": 5.0164,
       "nasdaq": 25247.95,
       "nasdaq_ema21": 24863.55,
       "ema_spread_pct": 0.001119,
